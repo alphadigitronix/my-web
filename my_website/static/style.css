@@ -1,0 +1,103 @@
+/* Website background */
+
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header design */
+
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 25px;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: white;
+    padding: 20px;
+}
+
+/* Common button design */
+
+.btn {
+    display: inline-block;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Home button */
+
+.home {
+    background-color: blue;
+}
+
+/* About button */
+
+.about {
+    background-color: green;
+}
+
+/* Services button */
+
+.services {
+    background-color: orange;
+    color: black;
+}
+
+/* Careers button */
+
+.careers {
+    background-color: purple;
+}
+
+/* Contact button */
+
+.contact {
+    background-color: red;
+}
+
+/* Button hover effect */
+
+.btn:hover {
+    opacity: 0.7;
+    transform: scale(1.05);
+}
+
+/* Main content */
+
+main {
+    padding: 50px 20px;
+    min-height: 350px;
+}
+
+/* Main heading */
+
+main h1 {
+    color: darkblue;
+    font-size: 35px;
+}
+
+/* Paragraph design */
+
+p {
+    font-size: 18px;
+}
+
+/* Footer design */
+
+footer {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+}
